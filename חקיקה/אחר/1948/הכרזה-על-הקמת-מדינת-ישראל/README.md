@@ -1,0 +1,5 @@
+# הכרזה על הקמת מדינת ישראל (Declaration of the Establishment of the State of Israel)
+
+Made by the Provisional State Council (מועצת העם) at Tel Aviv on 14 May 1948 and published in Iton Rishmi No. 1 of that day, p. 1. Section 1 of Basic Law: Human Dignity and Liberty and section 1 of Basic Law: Freedom of Occupation require the basic rights to be upheld in the spirit of the principles in this declaration.
+
+Text: the gazette text as transcribed by the Open Law Book on Hebrew Wikisource (https://he.wikisource.org/w/index.php?action=raw&oldid=2901781), one file per paragraph (20; the last two are the signing formula and the signatories). Checked against the Knesset's compilation of the Basic Laws (https://m.knesset.gov.il/Activity/Legislation/documents/knesset_laws.pdf, sha256 69d06b0a87da426caf47da819872d5925b3dde507a6c9f76a1f65750427c6d69): 20/20 paragraphs match letter for letter, except four spellings that the compilation modernises (תפלה / תפילה, המנהלת / המינהלת, מושתתה / מושתת, בטחון / ביטחון); the gazette spelling is kept.
