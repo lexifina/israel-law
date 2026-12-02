@@ -1,0 +1,17 @@
+{
+ "corpus": "il/national/acts",
+ "path": "israel/national/acts",
+ "acts": 15,
+ "future_branch": "future",
+ "publisher": "Hebrew Wikisource and Wikidata",
+ "name": "Israel",
+ "code": "IL",
+ "language": "he",
+ "coverage": "15 acts, 93 dated versions from 1949-06-21 to 2026-09-09",
+ "history": "in-force",
+ "history_from": "1949-06-21",
+ "record_to": "2026-10-30",
+ "checked_on": "2026-10-30",
+ "record_note": "Publisher: Hebrew Wikisource and Wikidata.",
+ "in_force_trailer": "In-force"
+}
