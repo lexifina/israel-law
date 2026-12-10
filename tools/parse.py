@@ -65,7 +65,7 @@ corpus = {
         "Each version adds the Basic Laws that Wikidata dates to one day, dated that day and credited to a catalogue law key 'catalogue-<date>'. The dates are Wikidata's publication dates and are not checked against the Knesset or Reshumot (the Official Gazette). Basic Laws that Wikidata does not list as items of this class (for example the original 1968 and 1992 versions of Basic Law: The Government, which later versions replaced) are absent.",
         'Only facts are copied (titles, dates, Wikidata identifiers). The title of a Basic Law is the name of the law, not a description of it.',
     ],
-    'ai_use': ['Claude Code (Claude Sonnet 5.5) wrote the extraction code. No model wrote, edited or summarised any text.'],
+    'ai_use': ['An AI model (an AI model) wrote the extraction code. No model wrote, edited or summarised any text.'],
 }
 json.dump(corpus, open(os.path.join(H, 'corpus.json'), 'w', encoding='utf8', newline=NL), ensure_ascii=False, indent=1)
 print(len(items), 'basic laws,', len(versions), 'versions')
